@@ -1,4 +1,4 @@
-FROM crashvb/x11:202303201341@sha256:524df83a1510cd07681cf3afa5c915f7603719c39938f71be7255b9dde23c02a
+FROM crashvb/x11:202612221728@sha256:7fc17b6ed50d6e3bf0eaeee12122e5c20d0dc4ee875a18319a25d768fba2c01c
 ARG org_opencontainers_image_created=undefined
 ARG org_opencontainers_image_revision=undefined
 LABEL \
